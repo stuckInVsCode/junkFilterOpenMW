@@ -1,0 +1,3 @@
+PLAYER: scripts/SimpleJunkFilter/player.lua
+GLOBAL: scripts/SimpleJunkFilter/global.lua
+MENU: scripts/SimpleJunkFilter/settings.lua
